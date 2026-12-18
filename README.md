@@ -1,6 +1,9 @@
 # AuraDesk — Glassmorphism Productivity Dashboard
 
 <p align="left">
+  <a href="https://auradeskdashboard.netlify.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Canl%C4%B1_Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Canlı Demo — Netlify" />
+  </a>
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=0b0f19" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 5" />
   <img src="https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 6" />
@@ -10,6 +13,8 @@
 </p>
 
 React, TypeScript (Vite), Tailwind CSS, Framer Motion ve Lucide React kullanılarak **Feature-Sliced Design (FSD)** mimarisiyle geliştirilmiş modern, cam efektli (Glassmorphism) görev ve verimlilik yönetim paneli.
+
+> **Canlı Demo:** [https://auradeskdashboard.netlify.app/](https://auradeskdashboard.netlify.app/)
 
 ## Ekran Görüntüsü
 
